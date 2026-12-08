@@ -70,3 +70,7 @@ Add query parameters to freeze one frame, which is useful for screenshots:
 - `ui=0` hides the controls, and `bare=1` hides the page text.
 - `pt=0.6` and `off=0.5` show that many seconds into power-on or power-off.
 - `roll`, `slip` and `degauss` take a progress value from 0 to 1.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
